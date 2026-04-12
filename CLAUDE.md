@@ -184,6 +184,7 @@ Active feature branch: `ruvsense-full-implementation` (PR #77)
 - `v1/data/proof/` — Deterministic CSI proof bundles
 - `.claude-flow/` — Claude Flow coordination state (committed for team sharing)
 - `.claude/` — Claude Code settings, agents, memory (committed for team sharing)
+- `.claude/behavioral-analysis/` — User behavioral profile, observation journal, and self-improvement system
 
 ## Project Architecture
 
